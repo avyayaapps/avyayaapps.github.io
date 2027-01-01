@@ -1,0 +1,13 @@
+# app-ads.txt
+# Purpose: tells ad buyers that only your account is authorised to sell this app's ads.
+#
+# HOW TO FILL THIS IN:
+# 1. In AdMob, open:  Apps  ->  (select your app)  ->  app-ads.txt  (or Settings -> app-ads.txt).
+# 2. AdMob shows you one line that looks EXACTLY like the example below, with your own
+#    publisher ID in place of pub-0000000000000000.
+# 3. Delete this whole comment block and the example line, paste the real line AdMob gives you, and save.
+# 4. This file must sit at the ROOT of the website you list as your developer website
+#    (e.g. https://YOURNAME.github.io/app-ads.txt).
+#
+# EXAMPLE (do not use as-is — replace with your own line from AdMob):
+google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0
