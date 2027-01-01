@@ -1,0 +1,948 @@
+{
+  "schemaVersion": 1,
+  "dataVersion": 26,
+  "dataDate": "2027-01-01",
+  "verified": true,
+  "taxYear": "2026-27",
+
+  "dueDates": [
+    {
+      "id": "gstr1_monthly", "group": "gst",
+      "title": { "en": "GSTR-1 (monthly)", "hi": "GSTR-1 (मासिक)" },
+      "note": { "en": "Outward supplies, monthly filers", "hi": "बिक्री का विवरण, मासिक फाइलर" },
+      "day": 11, "months": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12], "period": "month"
+    },
+    {
+      "id": "gstr3b_monthly", "group": "gst",
+      "title": { "en": "GSTR-3B (monthly)", "hi": "GSTR-3B (मासिक)" },
+      "note": { "en": "Summary return and tax payment", "hi": "सारांश रिटर्न और कर भुगतान" },
+      "day": 20, "months": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12], "period": "month"
+    },
+    {
+      "id": "iff", "group": "gst",
+      "title": { "en": "IFF (QRMP, optional)", "hi": "IFF (QRMP, वैकल्पिक)" },
+      "note": { "en": "B2B invoices for months 1 and 2 of the quarter", "hi": "तिमाही के पहले और दूसरे महीने के B2B इनवॉइस" },
+      "day": 13, "months": [2, 3, 5, 6, 8, 9, 11, 12], "period": "month"
+    },
+    {
+      "id": "pmt06", "group": "gst",
+      "title": { "en": "PMT-06 (QRMP tax payment)", "hi": "PMT-06 (QRMP कर भुगतान)" },
+      "note": { "en": "Tax for months 1 and 2 of the quarter", "hi": "तिमाही के पहले और दूसरे महीने का कर" },
+      "day": 25, "months": [2, 3, 5, 6, 8, 9, 11, 12], "period": "month"
+    },
+    {
+      "id": "gstr1_qrmp", "group": "gst",
+      "title": { "en": "GSTR-1 (quarterly, QRMP)", "hi": "GSTR-1 (तिमाही, QRMP)" },
+      "note": { "en": "Outward supplies, quarterly filers", "hi": "बिक्री का विवरण, तिमाही फाइलर" },
+      "day": 13, "months": [1, 4, 7, 10], "period": "quarter"
+    },
+    {
+      "id": "gstr3b_qrmp_x", "group": "gst",
+      "title": { "en": "GSTR-3B (QRMP, category X states)", "hi": "GSTR-3B (QRMP, श्रेणी X राज्य)" },
+      "note": {
+        "en": "Chhattisgarh, Madhya Pradesh, Gujarat, Maharashtra, Karnataka, Goa, Kerala, Tamil Nadu, Telangana, Andhra Pradesh, Dadra & Nagar Haveli and Daman & Diu, Puducherry, Andaman & Nicobar, Lakshadweep",
+        "hi": "छत्तीसगढ़, मध्य प्रदेश, गुजरात, महाराष्ट्र, कर्नाटक, गोवा, केरल, तमिलनाडु, तेलंगाना, आंध्र प्रदेश, दादरा और नगर हवेली एवं दमन और दीव, पुदुचेरी, अंडमान और निकोबार, लक्षद्वीप"
+      },
+      "day": 22, "months": [1, 4, 7, 10], "period": "quarter",
+      "verify": "State list confirmed by the owner on 31 December 2026."
+    },
+    {
+      "id": "gstr3b_qrmp_y", "group": "gst",
+      "title": { "en": "GSTR-3B (QRMP, category Y states)", "hi": "GSTR-3B (QRMP, श्रेणी Y राज्य)" },
+      "note": {
+        "en": "Himachal Pradesh, Punjab, Uttarakhand, Haryana, Rajasthan, Uttar Pradesh, Bihar, Sikkim, Arunachal Pradesh, Nagaland, Manipur, Mizoram, Tripura, Meghalaya, Assam, West Bengal, Jharkhand, Odisha, Jammu & Kashmir, Ladakh, Chandigarh, Delhi",
+        "hi": "हिमाचल प्रदेश, पंजाब, उत्तराखंड, हरियाणा, राजस्थान, उत्तर प्रदेश, बिहार, सिक्किम, अरुणाचल प्रदेश, नागालैंड, मणिपुर, मिज़ोरम, त्रिपुरा, मेघालय, असम, पश्चिम बंगाल, झारखंड, ओडिशा, जम्मू और कश्मीर, लद्दाख, चंडीगढ़, दिल्ली"
+      },
+      "day": 24, "months": [1, 4, 7, 10], "period": "quarter",
+      "verify": "State list confirmed by the owner on 31 December 2026."
+    },
+    {
+      "id": "cmp08", "group": "gst",
+      "title": { "en": "CMP-08 (composition)", "hi": "CMP-08 (कंपोज़िशन)" },
+      "note": { "en": "Quarterly tax payment, composition dealers", "hi": "कंपोज़िशन डीलर का तिमाही कर भुगतान" },
+      "day": 18, "months": [1, 4, 7, 10], "period": "quarter"
+    },
+    {
+      "id": "gstr4", "group": "gst",
+      "title": { "en": "GSTR-4 (composition, annual)", "hi": "GSTR-4 (कंपोज़िशन, वार्षिक)" },
+      "note": { "en": "Annual return for composition dealers", "hi": "कंपोज़िशन डीलर का वार्षिक रिटर्न" },
+      "day": 30, "months": [6], "period": "year",
+      "verify": "Confirmed (verified by the owner against sources, 31 December 2026): 30 June, from FY 2024-25 onwards, Notification 12/2024-CT."
+    },
+    {
+      "id": "gstr5", "group": "gst",
+      "title": { "en": "GSTR-5 (non-resident)", "hi": "GSTR-5 (अनिवासी)" },
+      "note": { "en": "Non-resident taxable persons", "hi": "अनिवासी करयोग्य व्यक्ति" },
+      "day": 13, "months": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12], "period": "month"
+    },
+    {
+      "id": "gstr5a", "group": "gst",
+      "title": { "en": "GSTR-5A (OIDAR)", "hi": "GSTR-5A (OIDAR)" },
+      "note": { "en": "Online services supplied from outside India", "hi": "भारत के बाहर से दी गई ऑनलाइन सेवाएँ" },
+      "day": 20, "months": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12], "period": "month"
+    },
+    {
+      "id": "gstr6", "group": "gst",
+      "title": { "en": "GSTR-6 (ISD)", "hi": "GSTR-6 (ISD)" },
+      "note": { "en": "Input Service Distributors", "hi": "इनपुट सेवा वितरक" },
+      "day": 13, "months": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12], "period": "month"
+    },
+    {
+      "id": "gstr7", "group": "gst",
+      "title": { "en": "GSTR-7 (GST TDS)", "hi": "GSTR-7 (GST TDS)" },
+      "note": { "en": "Deductors of TDS under GST", "hi": "GST के तहत TDS काटने वाले" },
+      "day": 10, "months": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12], "period": "month"
+    },
+    {
+      "id": "gstr8", "group": "gst",
+      "title": { "en": "GSTR-8 (GST TCS)", "hi": "GSTR-8 (GST TCS)" },
+      "note": { "en": "E-commerce operators", "hi": "ई-कॉमर्स ऑपरेटर" },
+      "day": 10, "months": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12], "period": "month"
+    },
+    {
+      "id": "gstr9", "group": "gst",
+      "title": { "en": "GSTR-9 / 9C (annual)", "hi": "GSTR-9 / 9C (वार्षिक)" },
+      "note": { "en": "Annual return and reconciliation", "hi": "वार्षिक रिटर्न और मिलान विवरण" },
+      "day": 31, "months": [12], "period": "year"
+    },
+    {
+      "id": "tds_payment", "group": "tds",
+      "title": { "en": "TDS payment", "hi": "TDS भुगतान" },
+      "note": { "en": "TDS deducted in March is due by 30 April", "hi": "मार्च में काटा गया TDS 30 अप्रैल तक जमा करें" },
+      "day": 7, "months": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12], "overrides": { "4": 30 }, "period": "month"
+    },
+    {
+      "id": "tcs_payment", "group": "tds",
+      "title": { "en": "TCS payment", "hi": "TCS भुगतान" },
+      "note": { "en": "Always the 7th of the next month. TCS collected in March is due by 7 April", "hi": "हमेशा अगले महीने की 7 तारीख। मार्च में वसूला गया TCS 7 अप्रैल तक जमा करें" },
+      "day": 7, "months": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12], "period": "month"
+    },
+    {
+      "id": "form141", "group": "tds",
+      "title": { "en": "Form 141 (old 26QB / QC / QD)", "hi": "फॉर्म 141 (पुराना 26QB / QC / QD)" },
+      "note": { "en": "TDS on property, rent and contract payments by individuals: within 30 days from the end of the month of deduction", "hi": "व्यक्तियों द्वारा संपत्ति, किराया और ठेका भुगतान पर TDS: कटौती के महीने के अंत से 30 दिन के भीतर" },
+      "daysAfterMonthEnd": 30, "months": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12], "period": "month",
+      "verify": "Confirmed (verified by the owner against sources, 31 December 2026): Forms 26QB/QC/QD/QE merged into Form 141; 30-day limit."
+    },
+    {
+      "id": "tds_return", "group": "tds",
+      "title": { "en": "TDS returns: Forms 138, 140, 144 (old 24Q, 26Q, 27Q)", "hi": "TDS रिटर्न: फॉर्म 138, 140, 144 (पुराने 24Q, 26Q, 27Q)" },
+      "note": { "en": "138 salary, 140 resident non-salary, 144 non-resident", "hi": "138 वेतन, 140 निवासी गैर-वेतन, 144 अनिवासी" },
+      "day": 31, "months": [1, 5, 7, 10], "period": "quarter"
+    },
+    {
+      "id": "tcs_return", "group": "tds",
+      "title": { "en": "TCS return: Form 143 (old 27EQ)", "hi": "TCS रिटर्न: फॉर्म 143 (पुराना 27EQ)" },
+      "note": { "en": "Same dates as TDS returns from tax year 2026-27", "hi": "कर वर्ष 2026-27 से TDS रिटर्न वाली ही तिथियाँ" },
+      "day": 31, "months": [1, 5, 7, 10], "period": "quarter",
+      "verify": "Confirmed (verified by the owner against sources, 31 December 2026): 31 July, 31 October, 31 January, 31 May. Changed from the plan, which had the 15th (old Rule 31AA)."
+    },
+    {
+      "id": "form131", "group": "tds",
+      "title": { "en": "TDS certificate: Form 131 (old 16A)", "hi": "TDS प्रमाणपत्र: फॉर्म 131 (पुराना 16A)" },
+      "note": { "en": "Issue within 15 days of the TDS return due date", "hi": "TDS रिटर्न की अंतिम तिथि से 15 दिन के भीतर जारी करें" },
+      "day": 15, "months": [2, 6, 8, 11], "period": "quarter"
+    },
+    {
+      "id": "form133", "group": "tds",
+      "title": { "en": "TCS certificate: Form 133 (old 27D)", "hi": "TCS प्रमाणपत्र: फॉर्म 133 (पुराना 27D)" },
+      "note": { "en": "Issue within 15 days of the TCS return due date", "hi": "TCS रिटर्न की अंतिम तिथि से 15 दिन के भीतर जारी करें" },
+      "day": 15, "months": [2, 6, 8, 11], "period": "quarter",
+      "verify": "Confirmed by calculation: 15 days after the TCS return dates, which the owner confirmed on 31 December 2026."
+    },
+    {
+      "id": "form130", "group": "tds",
+      "title": { "en": "Form 130 to employees (old Form 16)", "hi": "कर्मचारियों को फॉर्म 130 (पुराना फॉर्म 16)" },
+      "note": { "en": "Annual salary TDS certificate", "hi": "वेतन TDS का वार्षिक प्रमाणपत्र" },
+      "day": 15, "months": [6], "period": "year"
+    },
+    {
+      "id": "advance_tax", "group": "income_tax",
+      "title": { "en": "Advance tax", "hi": "अग्रिम कर" },
+      "note": { "en": "Cumulative share of the year's estimated tax", "hi": "वर्ष के अनुमानित कर का संचयी हिस्सा" },
+      "day": 15, "months": [3, 6, 9, 12], "period": "none",
+      "monthNotes": {
+        "6": { "en": "Pay up to 15% of the year's tax", "hi": "वर्ष के कर का 15% तक जमा करें" },
+        "9": { "en": "Pay up to 45% of the year's tax", "hi": "वर्ष के कर का 45% तक जमा करें" },
+        "12": { "en": "Pay up to 75% of the year's tax", "hi": "वर्ष के कर का 75% तक जमा करें" },
+        "3": { "en": "Pay 100% of the year's tax", "hi": "वर्ष के कर का 100% जमा करें" }
+      }
+    },
+    {
+      "id": "pf_payment", "group": "payroll",
+      "title": { "en": "PF payment and ECR", "hi": "PF भुगतान और ECR" },
+      "note": { "en": "Monthly payment and return, for employers with 20 or more employees", "hi": "मासिक भुगतान और रिटर्न, 20 या अधिक कर्मचारियों वाले नियोक्ता" },
+      "day": 15, "months": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12], "period": "month",
+      "verify": "Confirmed (verified by the owner against sources, 31 December 2026): the 15th.",
+      "verifyOther": "Confirmed (verified by the owner against sources, 31 December 2026): 20 or more employees."
+    },
+    {
+      "id": "esi_payment", "group": "payroll",
+      "title": { "en": "ESI payment", "hi": "ESI भुगतान" },
+      "note": { "en": "Monthly contribution, for employers with 10 or more employees (20 in some states)", "hi": "मासिक अंशदान, 10 या अधिक कर्मचारियों वाले नियोक्ता (कुछ राज्यों में 20)" },
+      "day": 15, "months": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12], "period": "month",
+      "verify": "Confirmed (verified by the owner against sources, 31 December 2026): the 15th.",
+      "verifyOther": "Confirmed (verified by the owner against sources, 31 December 2026): 10 or more employees; 20 in Maharashtra, Chandigarh and some other states."
+    },
+    {
+      "id": "esi_return", "group": "payroll",
+      "title": { "en": "ESI half-yearly return", "hi": "ESI अर्धवार्षिक रिटर्न" },
+      "note": { "en": "Made from the monthly filings; self-certify it on the ESIC portal", "hi": "मासिक फाइलिंग से अपने आप बनता है; ESIC पोर्टल पर स्व-प्रमाणित करें" },
+      "day": 11, "months": [5, 11], "period": "none",
+      "monthNotes": {
+        "5": { "en": "For Oct – Mar", "hi": "अक्टूबर – मार्च के लिए" },
+        "11": { "en": "For Apr – Sep", "hi": "अप्रैल – सितंबर के लिए" }
+      },
+      "verify": "Confirmed (verified by the owner against sources, 31 December 2026): 11 May and 11 November.",
+      "verifyOther": "Confirmed (verified by the owner against sources, 31 December 2026): self-certification on the ESIC portal is needed."
+    },
+    {
+      "id": "pt_mh_monthly", "group": "pt", "state": "MH",
+      "title": { "en": "Professional Tax, Maharashtra: monthly", "hi": "प्रोफेशनल टैक्स, महाराष्ट्र: मासिक" },
+      "note": { "en": "Deducted from salaries, paid by the employer", "hi": "वेतन से काटा जाता है, नियोक्ता जमा करता है" },
+      "day": 15, "months": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12], "period": "month",
+      "verify": "Confirmed by the owner on 31 December 2026: PTRC monthly, 15th of the following month."
+    },
+    {
+      "id": "pt_mh_annual", "group": "pt", "state": "MH",
+      "title": { "en": "Professional Tax, Maharashtra: annual return", "hi": "प्रोफेशनल टैक्स, महाराष्ट्र: वार्षिक रिटर्न" },
+      "note": { "en": "Employer annual return (PTRC)", "hi": "नियोक्ता का वार्षिक रिटर्न (PTRC)" },
+      "day": 15, "months": [3], "period": "none",
+      "verify": "Confirmed by the owner on 31 December 2026: 15 March (was 31 March), Maharashtra notification dated 28 February 2026 amending Rule 11(3)."
+    },
+    {
+      "id": "pt_mh_ptec", "group": "pt", "state": "MH",
+      "title": { "en": "Professional Tax, Maharashtra: enrolment tax (PTEC)", "hi": "प्रोफेशनल टैक्स, महाराष्ट्र: नामांकन कर (PTEC)" },
+      "note": { "en": "Paid once a year by the business or professional", "hi": "व्यवसाय या पेशेवर द्वारा वर्ष में एक बार" },
+      "day": 15, "months": [6], "period": "none",
+      "verify": "Confirmed by the owner on 31 December 2026: 15 June (was 30 June), Maharashtra notification dated 28 February 2026 amending Rule 11(3)."
+    },
+    {
+      "id": "pt_ka_monthly", "group": "pt", "state": "KA",
+      "title": { "en": "Professional Tax, Karnataka: monthly", "hi": "प्रोफेशनल टैक्स, कर्नाटक: मासिक" },
+      "note": { "en": "Deducted from salaries, paid by the employer", "hi": "वेतन से काटा जाता है, नियोक्ता जमा करता है" },
+      "day": 20, "months": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12], "period": "month",
+      "verify": "Confirmed (verified by the owner against sources, 31 December 2026): the 20th."
+    },
+    {
+      "id": "pt_ka_annual", "group": "pt", "state": "KA",
+      "title": { "en": "Professional Tax, Karnataka: annual return", "hi": "प्रोफेशनल टैक्स, कर्नाटक: वार्षिक रिटर्न" },
+      "note": { "en": "Form 4A", "hi": "फॉर्म 4A" },
+      "day": 30, "months": [4], "period": "year",
+      "verify": "Confirmed (verified by the owner, 1 January 2027): 30 April, Form 4A. Changed from 30 May, Form 5."
+    },
+    {
+      "id": "pt_tg_monthly", "group": "pt", "state": "TG",
+      "title": { "en": "Professional Tax, Telangana: monthly", "hi": "प्रोफेशनल टैक्स, तेलंगाना: मासिक" },
+      "note": { "en": "Deducted from salaries, paid by the employer", "hi": "वेतन से काटा जाता है, नियोक्ता जमा करता है" },
+      "day": 10, "months": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12], "period": "month",
+      "verify": "Confirmed (verified by the owner against sources, 31 December 2026): the 10th."
+    },
+    {
+      "id": "pt_ap_monthly", "group": "pt", "state": "AP",
+      "title": { "en": "Professional Tax, Andhra Pradesh: monthly", "hi": "प्रोफेशनल टैक्स, आंध्र प्रदेश: मासिक" },
+      "note": { "en": "Deducted from salaries, paid by the employer", "hi": "वेतन से काटा जाता है, नियोक्ता जमा करता है" },
+      "day": 10, "months": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12], "period": "month",
+      "verify": "Confirmed (verified by the owner against sources, 31 December 2026): the 10th."
+    },
+    {
+      "id": "pt_gj_monthly", "group": "pt", "state": "GJ",
+      "title": { "en": "Professional Tax, Gujarat: monthly", "hi": "प्रोफेशनल टैक्स, गुजरात: मासिक" },
+      "note": { "en": "Deducted from salaries, paid by the employer", "hi": "वेतन से काटा जाता है, नियोक्ता जमा करता है" },
+      "day": 15, "months": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12], "period": "month",
+      "verify": "Confirmed (verified by the owner against sources, 31 December 2026): the 15th."
+    },
+    {
+      "id": "pt_wb_monthly", "group": "pt", "state": "WB",
+      "title": { "en": "Professional Tax, West Bengal: monthly", "hi": "प्रोफेशनल टैक्स, पश्चिम बंगाल: मासिक" },
+      "note": { "en": "Deducted from salaries, paid by the employer", "hi": "वेतन से काटा जाता है, नियोक्ता जमा करता है" },
+      "day": 21, "months": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12], "period": "month",
+      "verify": "Confirmed (verified by the owner against sources, 31 December 2026): the 21st."
+    },
+    {
+      "id": "pt_wb_annual", "group": "pt", "state": "WB",
+      "title": { "en": "Professional Tax, West Bengal: annual return", "hi": "प्रोफेशनल टैक्स, पश्चिम बंगाल: वार्षिक रिटर्न" },
+      "note": { "en": "Employer annual return", "hi": "नियोक्ता का वार्षिक रिटर्न" },
+      "day": 30, "months": [4], "period": "year",
+      "verify": "Confirmed (verified by the owner, 1 January 2027): 30 April."
+    },
+    {
+      "id": "pt_tn_half", "group": "pt", "state": "TN",
+      "title": { "en": "Professional Tax, Tamil Nadu: half-yearly", "hi": "प्रोफेशनल टैक्स, तमिलनाडु: अर्धवार्षिक" },
+      "note": { "en": "Paid to the local body", "hi": "स्थानीय निकाय को जमा" },
+      "day": 31, "months": [3, 9], "overrides": { "9": 30 }, "period": "none",
+      "monthNotes": {
+        "3": { "en": "For Oct – Mar", "hi": "अक्टूबर – मार्च के लिए" },
+        "9": { "en": "For Apr – Sep", "hi": "अप्रैल – सितंबर के लिए" }
+      },
+      "verify": "Confirmed by the owner on 31 December 2026: 30 September and 31 March."
+    },
+    {
+      "id": "pt_mp_monthly", "group": "pt", "state": "MP",
+      "title": { "en": "Professional Tax, Madhya Pradesh: monthly", "hi": "प्रोफेशनल टैक्स, मध्य प्रदेश: मासिक" },
+      "note": { "en": "Deducted from salaries, paid by the employer", "hi": "वेतन से काटा जाता है, नियोक्ता जमा करता है" },
+      "day": 10, "months": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12], "period": "month",
+      "verify": "Confirmed (verified by the owner against sources, 31 December 2026): the 10th."
+    },
+    {
+      "id": "pt_kl_half", "group": "pt", "state": "KL",
+      "title": { "en": "Professional Tax, Kerala: half-yearly", "hi": "प्रोफेशनल टैक्स, केरल: अर्धवार्षिक" },
+      "note": { "en": "Paid to the local body", "hi": "स्थानीय निकाय को जमा" },
+      "day": 31, "months": [2, 8], "overrides": { "2": 28 }, "period": "none",
+      "monthNotes": {
+        "2": { "en": "Second half-year", "hi": "दूसरी छमाही" },
+        "8": { "en": "First half-year", "hi": "पहली छमाही" }
+      },
+      "verify": "Confirmed by the owner on 31 December 2026: 31 August and 28 February."
+    },
+    {
+      "id": "pt_pb_monthly", "group": "pt", "state": "PB",
+      "title": { "en": "Professional Tax, Punjab (PSDT): monthly", "hi": "प्रोफेशनल टैक्स, पंजाब (PSDT): मासिक" },
+      "note": { "en": "Punjab State Development Tax, deducted from salaries and paid by the employer", "hi": "पंजाब राज्य विकास कर, वेतन से काटा जाता है, नियोक्ता जमा करता है" },
+      "day": 30, "months": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12], "period": "month",
+      "verify": "Confirmed by the owner on 31 December 2026: 30th of the following month. In February the app uses the last day."
+    },
+    {
+      "id": "pt_as_monthly", "group": "pt", "state": "AS",
+      "title": { "en": "Professional Tax, Assam: monthly", "hi": "प्रोफेशनल टैक्स, असम: मासिक" },
+      "note": { "en": "Deducted from salaries, paid by the employer", "hi": "वेतन से काटा जाता है, नियोक्ता जमा करता है" },
+      "day": 28, "months": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12], "period": "month",
+      "verify": "Confirmed by the owner on 31 December 2026: monthly, the 28th. Shown as the month after the salary month, like the other states."
+    },
+    {
+      "id": "pt_br_annual", "group": "pt", "state": "BR",
+      "title": { "en": "Professional Tax, Bihar: annual", "hi": "प्रोफेशनल टैक्स, बिहार: वार्षिक" },
+      "note": { "en": "Paid once a year", "hi": "वर्ष में एक बार भुगतान" },
+      "day": 30, "months": [11], "period": "none",
+      "verify": "Confirmed by the owner on 31 December 2026: annual, 30 November."
+    },
+    {
+      "id": "pt_mz_annual", "group": "pt", "state": "MZ",
+      "title": { "en": "Professional Tax, Mizoram: annual", "hi": "प्रोफेशनल टैक्स, मिज़ोरम: वार्षिक" },
+      "note": { "en": "Paid once a year", "hi": "वर्ष में एक बार भुगतान" },
+      "day": 30, "months": [6], "period": "none",
+      "verify": "Confirmed by the owner on 31 December 2026: annual, 30 June."
+    },
+    {
+      "id": "roc_dpt3", "group": "mca",
+      "title": { "en": "DPT-3 (return of deposits)", "hi": "DPT-3 (जमा राशि का रिटर्न)" },
+      "note": { "en": "ROC / MCA filing for companies: deposits and loans outstanding on 31 March", "hi": "कंपनियों की ROC / MCA फाइलिंग: 31 मार्च को बकाया जमा राशि और ऋण" },
+      "day": 30, "months": [6], "period": "year",
+      "verify": "Confirmed (verified by the owner against sources, 31 December 2026): 30 June."
+    },
+    {
+      "id": "roc_dir3_kyc", "group": "mca",
+      "title": { "en": "DIR-3 KYC (directors and partners)", "hi": "DIR-3 KYC (निदेशक और साझेदार)" },
+      "note": { "en": "ROC / MCA filing, once every 3 financial years for each person with a DIN: company directors, and LLP designated partners too. The app shows 30 June every year and does not know your cycle. If it is not your year, tick it off", "hi": "ROC / MCA फाइलिंग, हर DIN धारक के लिए 3 वित्त वर्ष में एक बार: कंपनी के निदेशक, और LLP के नामित साझेदार भी। ऐप हर वर्ष 30 जून दिखाता है और आपका चक्र नहीं जानता। यदि यह आपका वर्ष नहीं है, तो इस पर टिक कर दें" },
+      "day": 30, "months": [6], "period": "none",
+      "monthNotes": { "6": { "en": "Once every 3 years: check if this is your year", "hi": "3 वर्ष में एक बार: देखें कि यह आपका वर्ष है या नहीं" } },
+      "verify": "Confirmed by the owner on 31 December 2026: once every three financial years, due 30 June, G.S.R. 943(E), effective 31 March 2026. Designated partners with a DIN must file too, so it also shows to LLP users."
+    },
+    {
+      "id": "roc_agm", "group": "mca",
+      "title": { "en": "AGM, last date", "hi": "वार्षिक आम बैठक (AGM), अंतिम तिथि" },
+      "note": { "en": "Companies: last date to hold the Annual General Meeting when the financial year ends on 31 March. Not needed for a One Person Company", "hi": "कंपनियाँ: 31 मार्च को वित्त वर्ष समाप्त होने पर वार्षिक आम बैठक की अंतिम तिथि। एक व्यक्ति कंपनी (OPC) के लिए ज़रूरी नहीं" },
+      "day": 30, "months": [9], "period": "year",
+      "verify": "Confirmed (verified by the owner against sources, 31 December 2026): 30 September. A company's first AGM can have a different last date; not covered in the app."
+    },
+    {
+      "id": "roc_adt1", "group": "mca",
+      "title": { "en": "ADT-1 (auditor appointment)", "hi": "ADT-1 (ऑडिटर की नियुक्ति)" },
+      "note": { "en": "ROC / MCA filing for companies, within 15 days of the AGM. This date assumes the AGM is on 30 September; if yours was earlier, this is due earlier. Tick it off if no auditor was appointed", "hi": "कंपनियों की ROC / MCA फाइलिंग, AGM के 15 दिन के भीतर। यह तिथि मानती है कि AGM 30 सितंबर को है; AGM पहले हुई हो तो यह भी पहले देय है। ऑडिटर नियुक्त न हुआ हो तो इस पर टिक कर दें" },
+      "day": 14, "months": [10], "period": "none",
+      "monthNotes": { "10": { "en": "Assumes AGM on 30 September", "hi": "माना गया है कि AGM 30 सितंबर को है" } },
+      "verify": "Confirmed (verified by the owner against sources, 31 December 2026): 14 October. Assumes a 30 September AGM."
+    },
+    {
+      "id": "roc_aoc4", "group": "mca",
+      "title": { "en": "AOC-4 (financial statements)", "hi": "AOC-4 (वित्तीय विवरण)" },
+      "note": { "en": "ROC / MCA filing for companies, within 30 days of the AGM. This date assumes the AGM is on 30 September; if yours was earlier, this is due earlier. A One Person Company files by 27 September: turn that on in My profile, under Other returns", "hi": "कंपनियों की ROC / MCA फाइलिंग, AGM के 30 दिन के भीतर। यह तिथि मानती है कि AGM 30 सितंबर को है; AGM पहले हुई हो तो यह भी पहले देय है। एक व्यक्ति कंपनी (OPC) 27 सितंबर तक फाइल करती है: इसे मेरी प्रोफ़ाइल में अन्य रिटर्न से चालू करें" },
+      "day": 30, "months": [10], "period": "year",
+      "monthNotes": { "10": { "en": "Assumes AGM on 30 September", "hi": "माना गया है कि AGM 30 सितंबर को है" } },
+      "verify": "Confirmed (verified by the owner against sources, 31 December 2026): 30 October. Assumes a 30 September AGM. The app shows the statutory date, not one-off extensions."
+    },
+    {
+      "id": "roc_aoc4_opc", "group": "mca",
+      "title": { "en": "AOC-4 for a One Person Company", "hi": "एक व्यक्ति कंपनी (OPC) के लिए AOC-4" },
+      "note": { "en": "ROC / MCA filing, 180 days from the end of the financial year. Replaces the usual AOC-4 and AGM dates", "hi": "ROC / MCA फाइलिंग, वित्त वर्ष समाप्त होने के 180 दिन के भीतर। सामान्य AOC-4 और AGM तिथियों की जगह" },
+      "day": 27, "months": [9], "period": "year",
+      "verify": "Confirmed (verified by the owner against sources, 31 December 2026): 27 September."
+    },
+    {
+      "id": "roc_mgt7", "group": "mca",
+      "title": { "en": "MGT-7 / MGT-7A (annual return)", "hi": "MGT-7 / MGT-7A (वार्षिक रिटर्न)" },
+      "note": { "en": "ROC / MCA filing for companies, within 60 days of the AGM. MGT-7A is for small companies and One Person Companies. This date assumes the AGM is on 30 September; if yours was earlier, this is due earlier", "hi": "कंपनियों की ROC / MCA फाइलिंग, AGM के 60 दिन के भीतर। MGT-7A छोटी कंपनियों और एक व्यक्ति कंपनियों (OPC) के लिए है। यह तिथि मानती है कि AGM 30 सितंबर को है; AGM पहले हुई हो तो यह भी पहले देय है" },
+      "day": 29, "months": [11], "period": "year",
+      "monthNotes": { "11": { "en": "Assumes AGM on 30 September", "hi": "माना गया है कि AGM 30 सितंबर को है" } },
+      "verify": "Confirmed (verified by the owner against sources, 31 December 2026): 29 November. Assumes a 30 September AGM. The app shows the statutory date, not one-off extensions."
+    },
+    {
+      "id": "roc_msme1", "group": "mca",
+      "title": { "en": "MSME-1 (dues to MSMEs)", "hi": "MSME-1 (MSME का बकाया)" },
+      "note": { "en": "ROC / MCA filing for companies that owe micro or small enterprises for more than 45 days", "hi": "उन कंपनियों की ROC / MCA फाइलिंग, जिन पर सूक्ष्म या लघु उद्यमों का 45 दिन से अधिक का बकाया है" },
+      "day": 30, "months": [4, 10], "overrides": { "10": 31 }, "period": "none",
+      "monthNotes": {
+        "4": { "en": "For Oct – Mar", "hi": "अक्टूबर – मार्च के लिए" },
+        "10": { "en": "For Apr – Sep", "hi": "अप्रैल – सितंबर के लिए" }
+      },
+      "verify": "Confirmed (verified by the owner against sources, 31 December 2026): 30 April and 31 October."
+    },
+    {
+      "id": "llp_form11", "group": "mca",
+      "title": { "en": "LLP Form 11 (annual return)", "hi": "LLP फॉर्म 11 (वार्षिक रिटर्न)" },
+      "note": { "en": "ROC / MCA filing for every LLP", "hi": "हर LLP की ROC / MCA फाइलिंग" },
+      "day": 30, "months": [5], "period": "year",
+      "verify": "Confirmed (verified by the owner against sources, 31 December 2026): 30 May."
+    },
+    {
+      "id": "llp_form8", "group": "mca",
+      "title": { "en": "LLP Form 8 (accounts and solvency)", "hi": "LLP फॉर्म 8 (लेखा और शोधन क्षमता)" },
+      "note": { "en": "ROC / MCA filing for every LLP: statement of account and solvency", "hi": "हर LLP की ROC / MCA फाइलिंग: लेखा और शोधन क्षमता का विवरण" },
+      "day": 30, "months": [10], "period": "year",
+      "verify": "Confirmed (verified by the owner against sources, 31 December 2026): 30 October."
+    }
+  ],
+
+  "states": [
+    { "id": "MH", "name": { "en": "Maharashtra", "hi": "महाराष्ट्र" }, "ptMaxPerYear": 2500,
+      "verify": "Confirmed (verified by the owner against sources, 31 December 2026): maximum 2,500." },
+    { "id": "KA", "name": { "en": "Karnataka", "hi": "कर्नाटक" }, "ptMaxPerYear": 2400,
+      "verify": "Confirmed (verified by the owner against sources, 31 December 2026): maximum 2,400." },
+    { "id": "TG", "name": { "en": "Telangana", "hi": "तेलंगाना" }, "ptMaxPerYear": 2400,
+      "verify": "Confirmed (verified by the owner against sources, 31 December 2026): maximum 2,400." },
+    { "id": "AP", "name": { "en": "Andhra Pradesh", "hi": "आंध्र प्रदेश" }, "ptMaxPerYear": 2400,
+      "verify": "Confirmed (verified by the owner against sources, 31 December 2026): maximum 2,400." },
+    { "id": "GJ", "name": { "en": "Gujarat", "hi": "गुजरात" }, "ptMaxPerYear": 2400,
+      "verify": "Confirmed (verified by the owner against sources, 31 December 2026): maximum 2,400." },
+    { "id": "WB", "name": { "en": "West Bengal", "hi": "पश्चिम बंगाल" }, "ptMaxPerYear": 2496,
+      "verify": "Confirmed (verified by the owner against sources, 31 December 2026): maximum 2,496 from 1 October 2026; it was 2,400 before." },
+    { "id": "TN", "name": { "en": "Tamil Nadu", "hi": "तमिलनाडु" }, "ptMaxPerYear": 2500,
+      "verify": "Confirmed (verified by the owner against sources, 31 December 2026): maximum 2,500." },
+    { "id": "MP", "name": { "en": "Madhya Pradesh", "hi": "मध्य प्रदेश" }, "ptMaxPerYear": 2500,
+      "verify": "Confirmed (verified by the owner against sources, 31 December 2026): maximum 2,500." },
+    { "id": "KL", "name": { "en": "Kerala", "hi": "केरल" }, "ptMaxPerYear": 2500,
+      "verify": "Confirmed by the owner on 31 December 2026." },
+    { "id": "PB", "name": { "en": "Punjab", "hi": "पंजाब" }, "ptMaxPerYear": 2400,
+      "verify": "Confirmed (verified by the owner against sources, 31 December 2026): maximum 2,400." },
+    { "id": "AS", "name": { "en": "Assam", "hi": "असम" }, "ptMaxPerYear": 2500,
+      "verify": "Confirmed (verified by the owner against sources, 31 December 2026): maximum 2,500." },
+    { "id": "BR", "name": { "en": "Bihar", "hi": "बिहार" }, "ptMaxPerYear": 2500,
+      "verify": "Confirmed (verified by the owner against sources, 31 December 2026): maximum 2,500." },
+    { "id": "MZ", "name": { "en": "Mizoram", "hi": "मिज़ोरम" }, "ptMaxPerYear": 2500,
+      "verify": "Confirmed (verified by the owner against sources, 31 December 2026): maximum 2,500." },
+    { "id": "DL", "name": { "en": "Delhi", "hi": "दिल्ली" }, "ptMaxPerYear": null,
+      "verify": "Confirmed by the owner on 31 December 2026: no Professional Tax." },
+    { "id": "HR", "name": { "en": "Haryana", "hi": "हरियाणा" }, "ptMaxPerYear": null,
+      "verify": "Confirmed by the owner on 31 December 2026: no Professional Tax." },
+    { "id": "UP", "name": { "en": "Uttar Pradesh", "hi": "उत्तर प्रदेश" }, "ptMaxPerYear": null,
+      "verify": "Confirmed by the owner on 31 December 2026: no Professional Tax." },
+    { "id": "RJ", "name": { "en": "Rajasthan", "hi": "राजस्थान" }, "ptMaxPerYear": null,
+      "verify": "Confirmed by the owner on 31 December 2026: no Professional Tax." },
+    { "id": "UK", "name": { "en": "Uttarakhand", "hi": "उत्तराखंड" }, "ptMaxPerYear": null,
+      "verify": "Confirmed by the owner on 31 December 2026: no Professional Tax." },
+    { "id": "CH", "name": { "en": "Chandigarh", "hi": "चंडीगढ़" }, "ptMaxPerYear": null,
+      "verify": "Confirmed by the owner on 31 December 2026: no Professional Tax." },
+    { "id": "OD", "name": { "en": "Odisha", "hi": "ओडिशा" }, "ptMaxPerYear": null, "ptAbolished": true,
+      "verify": "Confirmed by the owner on 31 December 2026: Professional Tax abolished, so no due dates." }
+  ],
+
+  "payroll": {
+    "pf": {
+      "employeeRate": 12, "employerRate": 12, "epsRate": 8.33, "edliRate": 0.5, "wageCeiling": 25000,
+      "verify": {
+        "employeeRate": "Confirmed (verified by the owner against sources, 31 December 2026): 12%.",
+        "employerRate": "Confirmed (verified by the owner against sources, 31 December 2026): 12%, which includes the pension share: 3.67% EPF + 8.33% EPS.",
+        "epsRate": "Confirmed (verified by the owner against sources, 31 December 2026): 8.33%, charged on wages up to wageCeiling.",
+        "edliRate": "Confirmed (verified by the owner against sources, 31 December 2026): 0.5%, at most 125 a month (0.5% of the 25,000 ceiling).",
+        "wageCeiling": "Confirmed by the owner: 25,000 from 17 September 2026, S.O. 5109(E). It was 15,000 up to 16 September 2026. Maximum EPS is now 2,083 a month (8.33% of 25,000 = 2,082.50, rounded); it was 1,250. The calculator uses only the current ceiling.",
+        "adminCharges": "Confirmed (verified by the owner against sources, 31 December 2026): 0.5%, at least 500 a month. Not in the calculator yet.",
+        "takeHome": "The take-home calculator charges both PF shares only on basic + DA up to wageCeiling, as the owner asked, and leaves EDLI, admin charges and gratuity out of the CTC. The PF calculator charges the full wages."
+      }
+    },
+    "esi": {
+      "employeeRate": 0.75, "employerRate": 3.25, "wageCeiling": 21000, "wageCeilingDisability": 25000,
+      "verify": {
+        "employeeRate": "Confirmed (verified by the owner against sources, 31 December 2026): 0.75%. The app does not apply the exemption for very low daily wages.",
+        "employerRate": "Confirmed (verified by the owner against sources, 31 December 2026): 3.25%.",
+        "wageCeiling": "Confirmed (verified by the owner against sources, 31 December 2026): 21,000.",
+        "wageCeilingDisability": "Confirmed (verified by the owner against sources, 31 December 2026): 25,000.",
+        "rounding": "Confirmed (cleared by the owner on 31 December 2026 by leaving it off the final flagged list): each share is rounded up to the next rupee.",
+        "takeHome": "The take-home calculator uses monthly gross pay as ESI wages, and applies ESI when the CTC less employer PF is within wageCeiling."
+      }
+    },
+    "hra": {
+      "metroPercent": 50, "otherPercent": 40, "rentMinusPercent": 10,
+      "metros": [
+        { "en": "Mumbai", "hi": "मुंबई" }, { "en": "Delhi", "hi": "दिल्ली" }, { "en": "Kolkata", "hi": "कोलकाता" }, { "en": "Chennai", "hi": "चेन्नई" },
+        { "en": "Bengaluru", "hi": "बेंगलुरु" }, { "en": "Hyderabad", "hi": "हैदराबाद" }, { "en": "Pune", "hi": "पुणे" }, { "en": "Ahmedabad", "hi": "अहमदाबाद" }
+      ],
+      "sections": "10(13A) / Schedule III",
+      "verify": {
+        "metroPercent": "Confirmed by the owner in the request for this calculator (50%).",
+        "otherPercent": "Confirmed by the owner in the request for this calculator (40%).",
+        "rentMinusPercent": "Confirmed by the owner in the request for this calculator (10%).",
+        "metros": "All eight cities confirmed by the owner on 31 December 2026 (rule 279, Income-tax Rules 2026).",
+        "sections": "Confirmed (verified by the owner, 1 January 2027): Schedule III (Table Sl. No. 11) with rule 279, old 10(13A).",
+        "regime": "Confirmed (verified by the owner, 1 January 2027): the exemption is only for the old regime, section 202 (old 115BAC)."
+      }
+    },
+    "gratuity": {
+      "daysPerYear": 15, "divisorCovered": 26, "divisorPolicy": 30, "roundUpAboveMonths": 6, "minYears": 5,
+      "maximum": 2000000, "taxFreeLimit": 2000000,
+      "verify": {
+        "daysPerYear": "Confirmed (verified by the owner against sources, 31 December 2026): 15 days.",
+        "divisorCovered": "Confirmed (verified by the owner against sources, 31 December 2026): 26.",
+        "divisorPolicy": "Confirmed (cleared by the owner on 31 December 2026 by leaving it off the final flagged list): 30.",
+        "roundUpAboveMonths": "Confirmed (verified by the owner against sources, 31 December 2026): only more than 6 months counts as a full year; exactly 6 does not. Code on Social Security 2020, sections 53 to 58.",
+        "minYears": "Confirmed (verified by the owner against sources, 31 December 2026): 5 years.",
+        "maximum": "Confirmed (verified by the owner against sources, 31 December 2026): 20,00,000. The app applies it in both modes, though an employer policy may allow more.",
+        "taxFreeLimit": "Confirmed (verified by the owner against sources, 31 December 2026): 20,00,000. It is a lifetime limit, so exemption used with an earlier employer reduces it. The app uses one formula in both modes; for employees not covered by the Act, the usual method takes the average salary of the last 10 months and ignores part years."
+      }
+    }
+  },
+
+  "incomeTax": {
+    "new": {
+      "standardDeduction": 75000,
+      "slabs": [
+        { "upTo": 400000, "rate": 0 }, { "upTo": 800000, "rate": 5 }, { "upTo": 1200000, "rate": 10 },
+        { "upTo": 1600000, "rate": 15 }, { "upTo": 2000000, "rate": 20 }, { "upTo": 2400000, "rate": 25 },
+        { "upTo": null, "rate": 30 }
+      ],
+      "rebateLimit": 1200000, "rebateMax": 60000, "rebateRelief": true, "maxSurcharge": 25,
+      "verify": {
+        "standardDeduction": "Confirmed by the owner in the request for this calculator (75,000).",
+        "slabs": "Confirmed (verified by the owner against sources, 31 December 2026). The section number is confirmed separately.",
+      "slabsSection": "Confirmed (verified by the owner, 1 January 2027): section 202 (old 115BAC) for the new regime slabs.",
+        "rebateLimit": "Confirmed (verified by the owner against sources, 31 December 2026): taxable income up to 12,00,000. Does not cover income taxed at special rates, such as capital gains; the calculator does not handle those.",
+        "rebateMax": "Confirmed (verified by the owner against sources, 31 December 2026): 60,000.",
+        "rebateRelief": "Confirmed (verified by the owner against sources, 31 December 2026): just above 12,00,000 the tax before cess is limited to the income above 12,00,000.",
+        "maxSurcharge": "Confirmed (verified by the owner against sources, 31 December 2026): capped at 25%."
+      }
+    },
+    "old": {
+      "standardDeduction": 50000,
+      "slabs": [
+        { "upTo": 250000, "rate": 0 }, { "upTo": 500000, "rate": 5 }, { "upTo": 1000000, "rate": 20 }, { "upTo": null, "rate": 30 }
+      ],
+      "slabsSenior": [
+        { "upTo": 300000, "rate": 0 }, { "upTo": 500000, "rate": 5 }, { "upTo": 1000000, "rate": 20 }, { "upTo": null, "rate": 30 }
+      ],
+      "slabsSuperSenior": [
+        { "upTo": 500000, "rate": 0 }, { "upTo": 1000000, "rate": 20 }, { "upTo": null, "rate": 30 }
+      ],
+      "rebateLimit": 500000, "rebateMax": 12500, "rebateRelief": false, "maxSurcharge": 37,
+      "maxSavings": 150000, "maxHomeLoanInterest": 200000, "maxProfessionalTax": 2500,
+      "verify": {
+        "standardDeduction": "Confirmed by the owner in the request for this calculator (50,000).",
+        "slabs": "Confirmed (verified by the owner against sources, 31 December 2026): below 60.",
+        "slabsSenior": "Confirmed (verified by the owner against sources, 31 December 2026): resident aged 60 to 79, nil up to 3,00,000.",
+        "slabsSuperSenior": "Confirmed (verified by the owner against sources, 31 December 2026): resident aged 80 or more, nil up to 5,00,000.",
+        "rebateLimit": "Confirmed (verified by the owner against sources, 31 December 2026): taxable income up to 5,00,000.",
+        "rebateMax": "Confirmed (verified by the owner against sources, 31 December 2026): 12,500.",
+        "rebateRelief": "Confirmed (verified by the owner against sources, 31 December 2026): no marginal relief just above 5,00,000.",
+        "maxSurcharge": "Confirmed (verified by the owner against sources, 31 December 2026): 37%.",
+        "maxSavings": "Confirmed by the owner in the request for this calculator (1,50,000).",
+        "maxHomeLoanInterest": "Confirmed by the owner in the request for this calculator (2,00,000). This is the limit for a home the owner lives in; a let-out home has other rules.",
+        "maxProfessionalTax": "Confirmed by the owner in the request for this calculator (2,500)."
+      }
+    },
+    "surcharge": [
+      { "above": 5000000, "rate": 10 }, { "above": 10000000, "rate": 15 }, { "above": 20000000, "rate": 25 }, { "above": 50000000, "rate": 37 }
+    ],
+    "cess": 4,
+    "rebateSections": "87A / 156", "savingsSections": "80C / 123", "homeLoanSections": "24(b) / 22",
+    "verify": {
+      "surcharge": "Confirmed (verified by the owner against sources, 31 December 2026): 10%, 15%, 25% and 37%.",
+      "surchargeRelief": "Confirmed (cleared by the owner on 31 December 2026 by leaving it off the final flagged list): marginal relief at each surcharge step.",
+      "cess": "Confirmed by the owner in the request for this calculator (4%).",
+      "rebateSections": "Confirmed (verified by the owner, 1 January 2027): section 156 (old 87A).",
+      "savingsSections": "Confirmed (verified by the owner, 1 January 2027): section 123 (old 80C).",
+      "homeLoanSections": "Confirmed (verified by the owner, 1 January 2027): section 22 (old 24(b)).",
+      "rounding": "Confirmed (verified by the owner against sources, 31 December 2026): taxable income and the total are rounded to the nearest 10.",
+      "scope": "Resident individual, all income treated as salary or pension taxed at normal rates. Capital gains, dividends (surcharge limited to 15%) and other special-rate income are not handled."
+    }
+  },
+
+  "noPanRate": 20,
+
+  "tds": [
+    {
+      "id": "salary", "oldSection": "192", "newSection": "392",
+      "verifySection": "Section numbers confirmed by the owner on 31 December 2026, from the tdsman TDS/TCS rate chart 2027.",
+      "title": { "en": "Salary", "hi": "वेतन" },
+      "note": { "en": "Deduct at the employee's average slab rate for the year. There is no flat rate, so this tool does not calculate it.", "hi": "कर्मचारी की वर्ष की औसत स्लैब दर से काटें। कोई निश्चित दर नहीं है, इसलिए यह टूल इसकी गणना नहीं करता।" },
+      "options": []
+    },
+    {
+      "id": "contractor", "oldSection": "194C", "newSection": "393(1) Sl. 6(i)",
+      "verifySection": "Section numbers confirmed by the owner on 31 December 2026, from the tdsman TDS/TCS rate chart 2027.",
+      "title": { "en": "Contractor / sub-contractor", "hi": "ठेकेदार / उप-ठेकेदार" },
+      "note": { "en": "Applies if one payment is above ₹30,000 or the year's total is above ₹1,00,000.", "hi": "एक भुगतान ₹30,000 से अधिक या वर्ष का कुल ₹1,00,000 से अधिक होने पर लागू।" },
+      "options": [
+        { "label": { "en": "Individual / HUF", "hi": "व्यक्ति / HUF" }, "newSection": "393(1) Sl. 6(i).D(a)", "rate": 1, "single": 30000, "annual": 100000 },
+        { "label": { "en": "Others (firm, company)", "hi": "अन्य (फर्म, कंपनी)" }, "newSection": "393(1) Sl. 6(i).D(b)", "rate": 2, "single": 30000, "annual": 100000 }
+      ]
+    },
+    {
+      "id": "professional", "oldSection": "194J", "newSection": "393(1) Sl. 6(iii)",
+      "verifySection": "Section numbers confirmed by the owner on 31 December 2026, from the tdsman TDS/TCS rate chart 2027. Call centre under 194J(a) and director's fees under 194J(b) follow the wording of the Act.",
+      "title": { "en": "Professional / technical fees", "hi": "पेशेवर / तकनीकी फीस" },
+      "note": { "en": "The ₹50,000 limit applies separately to each kind of fee. Director's fees have no limit.", "hi": "₹50,000 की सीमा हर प्रकार की फीस पर अलग से लागू है। निदेशक की फीस पर कोई सीमा नहीं।" },
+      "options": [
+        { "label": { "en": "Professional fees", "hi": "पेशेवर फीस" }, "oldSection": "194J(b)", "newSection": "393(1) Sl. 6(iii).D(b)", "rate": 10, "annual": 50000 },
+        { "label": { "en": "Technical services", "hi": "तकनीकी सेवाएँ" }, "oldSection": "194J(a)", "newSection": "393(1) Sl. 6(iii).D(a)", "rate": 2, "annual": 50000 },
+        { "label": { "en": "Call centre", "hi": "कॉल सेंटर" }, "oldSection": "194J(a)", "newSection": "393(1) Sl. 6(iii).D(a)", "rate": 2, "annual": 50000 },
+        { "label": { "en": "Director's fees", "hi": "निदेशक की फीस" }, "oldSection": "194J(b)", "newSection": "393(1) Sl. 6(iii).D(b)", "rate": 10 }
+      ],
+      "verify": "Confirmed by the owner on 31 December 2026: call centre 2%, professional fees 10%, limit 50,000.",
+      "verifyOther": "Confirmed (verified by the owner against sources, 31 December 2026): technical services 2%; director's fees 10% with no limit."
+    },
+    {
+      "id": "commission", "oldSection": "194H", "newSection": "393(1) Sl. 1(ii)",
+      "verifySection": "Section numbers confirmed by the owner on 31 December 2026, from the tdsman TDS/TCS rate chart 2027.",
+      "title": { "en": "Commission / brokerage", "hi": "कमीशन / दलाली" },
+      "note": { "en": "Not for insurance commission.", "hi": "बीमा कमीशन पर लागू नहीं।" },
+      "options": [ { "label": { "en": "All", "hi": "सभी" }, "rate": 2, "annual": 20000 } ]
+    },
+    {
+      "id": "rent_building", "oldSection": "194-I(b)", "newSection": "393(1) Sl. 2(ii).D(b)",
+      "verifySection": "Section numbers confirmed by the owner on 31 December 2026, from the tdsman TDS/TCS rate chart 2027.",
+      "title": { "en": "Rent: land, building, furniture", "hi": "किराया: भूमि, भवन, फर्नीचर" },
+      "note": { "en": "For businesses, and individuals / HUFs above the audit limit. Enter one month's rent.", "hi": "व्यवसायों और ऑडिट सीमा से ऊपर के व्यक्ति / HUF के लिए। एक महीने का किराया डालें।" },
+      "options": [ { "label": { "en": "All", "hi": "सभी" }, "rate": 10, "monthly": 50000 } ]
+    },
+    {
+      "id": "rent_plant", "oldSection": "194-I(a)", "newSection": "393(1) Sl. 2(ii).D(a)",
+      "verifySection": "Section numbers confirmed by the owner on 31 December 2026, from the tdsman TDS/TCS rate chart 2027.",
+      "title": { "en": "Rent: plant and machinery", "hi": "किराया: प्लांट और मशीनरी" },
+      "note": { "en": "Enter one month's rent.", "hi": "एक महीने का किराया डालें।" },
+      "options": [ { "label": { "en": "All", "hi": "सभी" }, "rate": 2, "monthly": 50000 } ]
+    },
+    {
+      "id": "rent_individual", "oldSection": "194-IB", "newSection": "393(1) Sl. 2(i)",
+      "verifySection": "Section number confirmed by the owner on 31 December 2026.",
+      "title": { "en": "Rent paid by individual / HUF (no audit)", "hi": "व्यक्ति / HUF द्वारा किराया (बिना ऑडिट)" },
+      "note": { "en": "Deduct once, in the last month of the year or tenancy, on the total rent. Enter one month's rent to see the tax for that month. With no PAN, the tax cannot exceed the last month's rent.", "hi": "वर्ष या किरायेदारी के अंतिम महीने में कुल किराए पर एक बार काटें। एक महीने का कर देखने के लिए उस महीने का किराया डालें। PAN न होने पर कर अंतिम महीने के किराए से अधिक नहीं हो सकता।" },
+      "options": [ { "label": { "en": "All", "hi": "सभी" }, "rate": 2, "monthly": 50000 } ]
+    },
+    {
+      "id": "property", "oldSection": "194-IA", "newSection": "393(1) Sl. 3(i)",
+      "verifySection": "Section number confirmed by the owner on 31 December 2026.",
+      "title": { "en": "Purchase of immovable property", "hi": "अचल संपत्ति की खरीद" },
+      "note": { "en": "Applies at ₹50 lakh or more. Use the higher of sale price and stamp duty value. Not for rural agricultural land.", "hi": "₹50 लाख या अधिक पर लागू। बिक्री मूल्य और स्टाम्प शुल्क मूल्य में से अधिक राशि लें। ग्रामीण कृषि भूमि पर लागू नहीं।" },
+      "options": [ { "label": { "en": "All", "hi": "सभी" }, "rate": 1, "transactionFrom": 5000000 } ]
+    },
+    {
+      "id": "interest", "oldSection": "194A", "newSection": "393(1) Sl. 5(ii), 5(iii)",
+      "verifySection": "Section numbers confirmed by the owner on 31 December 2026, from the tdsman TDS/TCS rate chart 2027. 5(iii) for payers other than banks also confirmed: the Act limits 5(ii) to banks, co-operative banks and post offices.",
+      "title": { "en": "Interest (other than securities)", "hi": "ब्याज (प्रतिभूतियों के अलावा)" },
+      "note": { "en": "Bank limits also cover co-operative banks and post offices.", "hi": "बैंक की सीमा सहकारी बैंकों और डाकघरों पर भी लागू है।" },
+      "options": [
+        { "label": { "en": "Paid by others", "hi": "अन्य द्वारा भुगतान" }, "newSection": "393(1) Sl. 5(iii)", "rate": 10, "annual": 10000 },
+        { "label": { "en": "Paid by bank", "hi": "बैंक द्वारा भुगतान" }, "newSection": "393(1) Sl. 5(ii).D(b)", "rate": 10, "annual": 50000 },
+        { "label": { "en": "Bank, to senior citizen", "hi": "बैंक से वरिष्ठ नागरिक को" }, "newSection": "393(1) Sl. 5(ii).D(a)", "rate": 10, "annual": 100000 }
+      ]
+    },
+    {
+      "id": "dividend", "oldSection": "194", "newSection": "393(1) Sl. 7",
+      "verifySection": "Section numbers confirmed by the owner on 31 December 2026, from the tdsman TDS/TCS rate chart 2027.",
+      "title": { "en": "Dividend", "hi": "लाभांश" },
+      "note": { "en": "The ₹10,000 limit is only for individuals paid by a non-cash mode.", "hi": "₹10,000 की सीमा केवल गैर-नकद माध्यम से भुगतान पाने वाले व्यक्तियों के लिए है।" },
+      "options": [
+        { "label": { "en": "Individual", "hi": "व्यक्ति" }, "rate": 10, "annual": 10000 },
+        { "label": { "en": "Others", "hi": "अन्य" }, "rate": 10 }
+      ],
+      "verify": "Confirmed (verified by the owner against sources, 31 December 2026): the 10,000 limit is for individuals only (section 393(4)); others have no limit."
+    },
+    {
+      "id": "insurance_commission", "oldSection": "194D", "newSection": "393(1) Sl. 1(i)",
+      "verifySection": "Section numbers confirmed by the owner on 31 December 2026, from the tdsman TDS/TCS rate chart 2027.",
+      "title": { "en": "Insurance commission", "hi": "बीमा कमीशन" },
+      "note": { "en": "", "hi": "" },
+      "options": [
+        { "label": { "en": "Not a company", "hi": "कंपनी नहीं" }, "rate": 2, "annual": 20000 },
+        { "label": { "en": "Company", "hi": "कंपनी" }, "rate": 10, "annual": 20000 }
+      ],
+      "verify": "The Act says 'rates in force', so the rate sits in the Finance Act. Plan says 2% ind/HUF and 10% others. A firm at 2% is confirmed by the owner on 31 December 2026."
+    },
+    {
+      "id": "life_insurance", "oldSection": "194DA", "newSection": "393(1) Sl. 8(i)",
+      "verifySection": "Section numbers confirmed by the owner on 31 December 2026, from the tdsman TDS/TCS rate chart 2027.",
+      "title": { "en": "Life insurance maturity (taxable policy)", "hi": "जीवन बीमा परिपक्वता (कर योग्य पॉलिसी)" },
+      "note": { "en": "Tax is on the income part: amount paid minus premiums. The ₹1,00,000 limit is on the amount paid.", "hi": "कर केवल आय वाले हिस्से पर है: प्राप्त राशि घटा प्रीमियम। ₹1,00,000 की सीमा भुगतान राशि पर है।" },
+      "basis": "incomePortion",
+      "options": [ { "label": { "en": "All", "hi": "सभी" }, "rate": 2, "transactionFrom": 100000 } ],
+      "verify": "Confirmed (verified by the owner against sources, 31 December 2026): 2% on the income part, since 1 October 2024. Changed from the plan (5%)."
+    },
+    {
+      "id": "lottery_commission", "oldSection": "194G", "newSection": "393(3) Sl. 4",
+      "verifySection": "Section numbers confirmed by the owner on 31 December 2026, from the tdsman TDS/TCS rate chart 2027.",
+      "title": { "en": "Lottery ticket commission", "hi": "लॉटरी टिकट कमीशन" },
+      "note": { "en": "", "hi": "" },
+      "options": [ { "label": { "en": "All", "hi": "सभी" }, "rate": 2, "annual": 20000 } ]
+    },
+    {
+      "id": "ecommerce", "oldSection": "194-O", "newSection": "393(1) Sl. 8(v)",
+      "verifySection": "Section numbers confirmed by the owner on 31 December 2026, from the tdsman TDS/TCS rate chart 2027.",
+      "title": { "en": "E-commerce operator to seller", "hi": "ई-कॉमर्स ऑपरेटर से विक्रेता को" },
+      "note": { "en": "On the gross sale amount. The ₹5 lakh limit is only for individuals / HUFs who give PAN or Aadhaar.", "hi": "सकल बिक्री राशि पर। ₹5 लाख की सीमा केवल PAN या आधार देने वाले व्यक्ति / HUF के लिए है।" },
+      "limitNeedsPan": true,
+      "options": [
+        { "label": { "en": "Individual / HUF", "hi": "व्यक्ति / HUF" }, "rate": 0.1, "noPanRate": 5, "annual": 500000 },
+        { "label": { "en": "Others", "hi": "अन्य" }, "rate": 0.1, "noPanRate": 5 }
+      ],
+      "verify": "Confirmed (cleared by the owner on 31 December 2026 by leaving it off the final flagged list): 5% without PAN, not 20%. Section 397(2) confirmed separately."
+    },
+    {
+      "id": "goods", "oldSection": "194Q", "newSection": "393(1) Sl. 8(ii)",
+      "verifySection": "Section numbers confirmed by the owner on 31 December 2026, from the tdsman TDS/TCS rate chart 2027.",
+      "title": { "en": "Purchase of goods", "hi": "माल की खरीद" },
+      "note": { "en": "Only if the buyer's turnover last year was above ₹10 crore. Tax is only on the part above ₹50 lakh per seller.", "hi": "केवल तब, जब खरीदार का पिछले वर्ष का टर्नओवर ₹10 करोड़ से अधिक हो। कर प्रति विक्रेता ₹50 लाख से ऊपर की राशि पर ही है।" },
+      "basis": "excess",
+      "options": [ { "label": { "en": "All", "hi": "सभी" }, "rate": 0.1, "noPanRate": 5, "annual": 5000000 } ],
+      "verify": "Confirmed (cleared by the owner on 31 December 2026 by leaving it off the final flagged list): 5% without PAN, not 20%. Section 397(2) confirmed separately."
+    },
+    {
+      "id": "cash", "oldSection": "194N", "newSection": "393(3) Sl. 5",
+      "verifySection": "Section numbers confirmed by the owner on 31 December 2026, from the tdsman TDS/TCS rate chart 2027.",
+      "title": { "en": "Cash withdrawal from bank", "hi": "बैंक से नकद निकासी" },
+      "note": { "en": "Deducted by the bank on the part above the limit. Lower limits apply to non-filers: in general, someone who has not filed income tax returns for the last 3 years.", "hi": "सीमा से ऊपर की राशि पर बैंक द्वारा काटा जाता है। रिटर्न न भरने वालों के लिए सीमा कम है: आम तौर पर, जिन्होंने पिछले 3 वर्ष के आयकर रिटर्न नहीं भरे।" },
+      "basis": "excess",
+      "options": [
+        { "label": { "en": "Others", "hi": "अन्य" }, "newSection": "393(3) Sl. 5.D(b)", "rate": 2, "annual": 10000000,
+          "nonFiler": [ { "above": 2000000, "rate": 2 }, { "above": 10000000, "rate": 5 } ] },
+        { "label": { "en": "Co-operative society", "hi": "सहकारी समिति" }, "newSection": "393(3) Sl. 5.D(a)", "rate": 2, "annual": 30000000,
+          "nonFiler": [ { "above": 2000000, "rate": 2 }, { "above": 30000000, "rate": 5 } ] }
+      ],
+      "verify": "Confirmed by the owner on 31 December 2026: filers 2% above 1 crore (co-operative society 3 crore); non-filers 2% above 20 lakh up to 1 crore, 5% above 1 crore.",
+      "verifyNonFilerSociety": "Confirmed (verified by the owner against sources, 31 December 2026): for a co-operative society that is a non-filer, 5% applies above 3 crore.",
+      "verifyNonFilerMeaning": "Confirmed (verified by the owner against sources, 31 December 2026): a non-filer is someone with no income tax returns for the last 3 years."
+    },
+    {
+      "id": "perquisite", "oldSection": "194R", "newSection": "393(1) Sl. 8(iv)",
+      "verifySection": "Section numbers confirmed by the owner on 31 December 2026, from the tdsman TDS/TCS rate chart 2027.",
+      "title": { "en": "Business benefits / perquisites", "hi": "व्यावसायिक लाभ / अनुलाभ" },
+      "note": { "en": "On the value of gifts, trips, samples and other benefits given to a business or professional.", "hi": "किसी व्यवसायी या पेशेवर को दिए उपहार, यात्रा, सैंपल और अन्य लाभ के मूल्य पर।" },
+      "options": [ { "label": { "en": "All", "hi": "सभी" }, "rate": 10, "annual": 20000 } ]
+    },
+    {
+      "id": "partner", "oldSection": "194T", "newSection": "393(3) Sl. 7",
+      "verifySection": "Section numbers confirmed by the owner on 31 December 2026, from the tdsman TDS/TCS rate chart 2027.",
+      "title": { "en": "Partner's salary, interest, commission", "hi": "साझेदार का वेतन, ब्याज, कमीशन" },
+      "note": { "en": "Paid by a firm or LLP to its partner. Not on share of profit or drawings of capital.", "hi": "फर्म या LLP द्वारा साझेदार को भुगतान। लाभ के हिस्से या पूँजी की निकासी पर लागू नहीं।" },
+      "options": [ { "label": { "en": "All", "hi": "सभी" }, "rate": 10, "annual": 20000 } ]
+    },
+    {
+      "id": "individual_contract", "oldSection": "194M", "newSection": "393(1) Sl. 6(ii)",
+      "verifySection": "Section number confirmed by the owner on 31 December 2026.",
+      "title": { "en": "Contract / professional fees paid by individual or HUF", "hi": "व्यक्ति या HUF द्वारा ठेका / पेशेवर भुगतान" },
+      "note": { "en": "For individuals / HUFs who are not required to deduct under 194C, 194H or 194J.", "hi": "उन व्यक्ति / HUF के लिए जिन्हें 194C, 194H या 194J में TDS काटना ज़रूरी नहीं।" },
+      "options": [ { "label": { "en": "All", "hi": "सभी" }, "rate": 2, "annual": 5000000 } ]
+    }
+  ],
+
+  "gst": {
+    "rates": [18, 5, 40, 3, 0.25],
+    "olderRates": [12, 28],
+    "qrmpStatesVerify": "Decides whether a QRMP user sees gstr3b_qrmp_x or gstr3b_qrmp_y. State lists confirmed by the owner on 31 December 2026.",
+    "qrmpStates": [
+      { "id": "AN", "category": "X", "name": { "en": "Andaman & Nicobar", "hi": "अंडमान और निकोबार" } },
+      { "id": "AP", "category": "X", "name": { "en": "Andhra Pradesh", "hi": "आंध्र प्रदेश" } },
+      { "id": "CG", "category": "X", "name": { "en": "Chhattisgarh", "hi": "छत्तीसगढ़" } },
+      { "id": "DD", "category": "X", "name": { "en": "Dadra & Nagar Haveli and Daman & Diu", "hi": "दादरा और नगर हवेली एवं दमन और दीव" } },
+      { "id": "GA", "category": "X", "name": { "en": "Goa", "hi": "गोवा" } },
+      { "id": "GJ", "category": "X", "name": { "en": "Gujarat", "hi": "गुजरात" } },
+      { "id": "KA", "category": "X", "name": { "en": "Karnataka", "hi": "कर्नाटक" } },
+      { "id": "KL", "category": "X", "name": { "en": "Kerala", "hi": "केरल" } },
+      { "id": "LD", "category": "X", "name": { "en": "Lakshadweep", "hi": "लक्षद्वीप" } },
+      { "id": "MP", "category": "X", "name": { "en": "Madhya Pradesh", "hi": "मध्य प्रदेश" } },
+      { "id": "MH", "category": "X", "name": { "en": "Maharashtra", "hi": "महाराष्ट्र" } },
+      { "id": "PY", "category": "X", "name": { "en": "Puducherry", "hi": "पुदुचेरी" } },
+      { "id": "TN", "category": "X", "name": { "en": "Tamil Nadu", "hi": "तमिलनाडु" } },
+      { "id": "TG", "category": "X", "name": { "en": "Telangana", "hi": "तेलंगाना" } },
+      { "id": "AR", "category": "Y", "name": { "en": "Arunachal Pradesh", "hi": "अरुणाचल प्रदेश" } },
+      { "id": "AS", "category": "Y", "name": { "en": "Assam", "hi": "असम" } },
+      { "id": "BR", "category": "Y", "name": { "en": "Bihar", "hi": "बिहार" } },
+      { "id": "CH", "category": "Y", "name": { "en": "Chandigarh", "hi": "चंडीगढ़" } },
+      { "id": "DL", "category": "Y", "name": { "en": "Delhi", "hi": "दिल्ली" } },
+      { "id": "HR", "category": "Y", "name": { "en": "Haryana", "hi": "हरियाणा" } },
+      { "id": "HP", "category": "Y", "name": { "en": "Himachal Pradesh", "hi": "हिमाचल प्रदेश" } },
+      { "id": "JK", "category": "Y", "name": { "en": "Jammu & Kashmir", "hi": "जम्मू और कश्मीर" } },
+      { "id": "JH", "category": "Y", "name": { "en": "Jharkhand", "hi": "झारखंड" } },
+      { "id": "LA", "category": "Y", "name": { "en": "Ladakh", "hi": "लद्दाख" } },
+      { "id": "MN", "category": "Y", "name": { "en": "Manipur", "hi": "मणिपुर" } },
+      { "id": "ML", "category": "Y", "name": { "en": "Meghalaya", "hi": "मेघालय" } },
+      { "id": "MZ", "category": "Y", "name": { "en": "Mizoram", "hi": "मिज़ोरम" } },
+      { "id": "NL", "category": "Y", "name": { "en": "Nagaland", "hi": "नागालैंड" } },
+      { "id": "OD", "category": "Y", "name": { "en": "Odisha", "hi": "ओडिशा" } },
+      { "id": "PB", "category": "Y", "name": { "en": "Punjab", "hi": "पंजाब" } },
+      { "id": "RJ", "category": "Y", "name": { "en": "Rajasthan", "hi": "राजस्थान" } },
+      { "id": "SK", "category": "Y", "name": { "en": "Sikkim", "hi": "सिक्किम" } },
+      { "id": "TR", "category": "Y", "name": { "en": "Tripura", "hi": "त्रिपुरा" } },
+      { "id": "UP", "category": "Y", "name": { "en": "Uttar Pradesh", "hi": "उत्तर प्रदेश" } },
+      { "id": "UK", "category": "Y", "name": { "en": "Uttarakhand", "hi": "उत्तराखंड" } },
+      { "id": "WB", "category": "Y", "name": { "en": "West Bengal", "hi": "पश्चिम बंगाल" } }
+    ],
+    "ratesVerify": "Confirmed (verified by the owner against sources, 31 December 2026): 5/18/40 are the main slabs since 22 September 2025; 12 and 28 are removed and shown only under 'Older rates', for prior-period invoices and amendments.",
+    "interest": [
+      { "id": "late_payment", "label": { "en": "Late tax payment", "hi": "कर का देर से भुगतान" }, "rate": 18 },
+      {
+        "id": "wrong_itc", "label": { "en": "Wrong ITC used", "hi": "गलत ITC का उपयोग" }, "rate": 18,
+        "verify": "Confirmed (verified by the owner against sources, 31 December 2026): 18% on ITC wrongly availed and used, section 50(3). Changed from the plan (24%)."
+      }
+    ],
+    "lateFees": [
+      {
+        "id": "gstr1_3b", "title": { "en": "GSTR-1 / GSTR-3B", "hi": "GSTR-1 / GSTR-3B" },
+        "options": [
+          { "label": { "en": "Nil return", "hi": "शून्य रिटर्न" }, "perDay": 20, "cap": 500 },
+          { "label": { "en": "Turnover up to ₹1.5 crore", "hi": "टर्नओवर ₹1.5 करोड़ तक" }, "perDay": 50, "cap": 2000 },
+          { "label": { "en": "₹1.5 crore to ₹5 crore", "hi": "₹1.5 करोड़ से ₹5 करोड़" }, "perDay": 50, "cap": 5000 },
+          { "label": { "en": "Above ₹5 crore", "hi": "₹5 करोड़ से अधिक" }, "perDay": 50, "cap": 10000 }
+        ]
+      },
+      {
+        "id": "gstr4", "title": { "en": "GSTR-4 (composition)", "hi": "GSTR-4 (कंपोज़िशन)" },
+        "options": [
+          { "label": { "en": "Nil return", "hi": "शून्य रिटर्न" }, "perDay": 20, "cap": 500 },
+          { "label": { "en": "Tax payable", "hi": "कर देय" }, "perDay": 50, "cap": 2000 }
+        ],
+        "verify": "Confirmed (verified by the owner against sources, 31 December 2026): nil return 20 a day.",
+      "verifyOther": "Confirmed (verified by the owner against sources, 31 December 2026): nil return capped at 500; 50 a day with a cap of 2,000 when tax is payable."
+      },
+      {
+        "id": "gstr7", "title": { "en": "GSTR-7 (GST TDS)", "hi": "GSTR-7 (GST TDS)" },
+        "options": [
+          { "label": { "en": "Nil return", "hi": "शून्य रिटर्न" }, "perDay": 0, "cap": 0 },
+          { "label": { "en": "Tax deducted", "hi": "कर काटा गया" }, "perDay": 50, "cap": 2000 }
+        ],
+        "verify": "Confirmed (verified by the owner against sources, 31 December 2026): nil returns fully waived, Notification 23/2024-CT.",
+      "verifyOther": "Confirmed (verified by the owner against sources, 31 December 2026): 50 a day with a cap of 2,000 when tax was deducted."
+      },
+      {
+        "id": "gstr9", "title": { "en": "GSTR-9 (annual)", "hi": "GSTR-9 (वार्षिक)" },
+        "options": [
+          { "label": { "en": "Turnover up to ₹5 crore", "hi": "टर्नओवर ₹5 करोड़ तक" }, "perDay": 50, "capTurnoverPercent": 0.04 },
+          { "label": { "en": "₹5 crore to ₹20 crore", "hi": "₹5 करोड़ से ₹20 करोड़" }, "perDay": 100, "capTurnoverPercent": 0.04 },
+          { "label": { "en": "Above ₹20 crore", "hi": "₹20 करोड़ से अधिक" }, "perDay": 200, "capTurnoverPercent": 0.5 }
+        ],
+        "verify": "Confirmed by the owner on 31 December 2026. Changed from the plan (flat 200/day): per-day fee depends on turnover; cap is a percent of turnover in the State/UT (CGST + SGST combined)."
+      }
+    ]
+  },
+
+  "tdsCharges": {
+    "lateDeductionPerMonth": 1,
+    "latePaymentPerMonth": 1.5,
+    "interestSections": "398(3) / 201(1A)",
+    "returnFeePerDay": 200,
+    "feeSections": "427 / 234E"
+  },
+
+  "reference": [
+    {
+      "id": "pf", "title": { "en": "Provident Fund (PF)", "hi": "भविष्य निधि (PF)" },
+      "body": {
+        "en": "A central scheme, the same in every state. It applies to establishments with 20 or more employees.\n• Pay and file the ECR by the 15th of the next month\n• Employee: 12% of basic + DA\n• Employer: 12%, split into 8.33% pension (EPS) and the rest to EPF\n• The pension share is worked out on wages up to ₹25,000 a month (from 17 September 2026; ₹15,000 before that), so it is at most ₹2,083 a month\n• The employer also pays EDLI 0.5% and admin charges\n\nPaid late: 12% interest a year, plus damages. There is no separate monthly return, and annual Forms 3A and 6A have been stopped.",
+        "hi": "केंद्रीय योजना, हर राज्य में एक जैसी। 20 या अधिक कर्मचारियों वाले प्रतिष्ठानों पर लागू।\n• अगले महीने की 15 तारीख तक भुगतान और ECR\n• कर्मचारी: मूल वेतन + DA का 12%\n• नियोक्ता: 12%, जिसमें 8.33% पेंशन (EPS) और बाकी EPF में\n• पेंशन का हिस्सा ₹25,000 मासिक तक के वेतन पर निकलता है (17 सितंबर 2026 से; पहले ₹15,000), यानी अधिकतम ₹2,083 मासिक\n• नियोक्ता EDLI 0.5% और प्रशासनिक शुल्क भी देता है\n\nदेरी पर: 12% वार्षिक ब्याज और हर्जाना। अलग मासिक रिटर्न नहीं है, और वार्षिक फॉर्म 3A व 6A बंद हो चुके हैं।"
+      },
+      "verify": "Confirmed (verified by the owner against sources, 31 December 2026): rates and the 15th.",
+      "verifyLate": "Confirmed (verified by the owner against sources, 31 December 2026): 20 or more employees; paid late, 12% interest a year plus damages of 1% a month.",
+      "verifyOther": "Confirmed (verified by the owner against sources, 31 December 2026): interest under section 7Q and damages under section 14B. For information, not confirmed and not in the app: KPMG (July 2026) reports a late fee of 500 a day for delayed returns under a new EPF Scheme 2026."
+    },
+    {
+      "id": "esi", "title": { "en": "Employees' State Insurance (ESI)", "hi": "कर्मचारी राज्य बीमा (ESI)" },
+      "body": {
+        "en": "A central scheme, the same in every state. It applies to establishments with 10 or more employees (20 in some states).\n• Pay by the 15th of the next month\n• Employee: 0.75% of ESI wages\n• Employer: 3.25% of ESI wages\n• Covers wages up to ₹21,000 a month (₹25,000 for a person with disability)\n• Contribution periods: April to September, and October to March\n• Half-yearly return: 11 November and 11 May. It is made from the monthly filings, and you self-certify it on the ESIC portal\n\nPaid late: 12% interest a year, plus damages.",
+        "hi": "केंद्रीय योजना, हर राज्य में एक जैसी। 10 या अधिक कर्मचारियों वाले प्रतिष्ठानों पर लागू (कुछ राज्यों में 20)।\n• अगले महीने की 15 तारीख तक भुगतान\n• कर्मचारी: ESI वेतन का 0.75%\n• नियोक्ता: ESI वेतन का 3.25%\n• ₹21,000 मासिक तक के वेतन पर लागू (दिव्यांग व्यक्ति के लिए ₹25,000)\n• अंशदान अवधि: अप्रैल से सितंबर, और अक्टूबर से मार्च\n• अर्धवार्षिक रिटर्न: 11 नवंबर और 11 मई। यह मासिक फाइलिंग से बनता है और ESIC पोर्टल पर स्व-प्रमाणित करना होता है\n\nदेरी पर: 12% वार्षिक ब्याज और हर्जाना।"
+      },
+      "verify": "Confirmed (verified by the owner against sources, 31 December 2026): rates, ceilings and dates.",
+      "verifyLate": "Confirmed (verified by the owner against sources, 31 December 2026): 10 or more employees (20 in Maharashtra, Chandigarh and some other states); paid late, 12% interest a year plus damages of 5% to 25%."
+    },
+    {
+      "id": "gratuity", "title": { "en": "Gratuity", "hi": "ग्रेच्युटी" },
+      "body": {
+        "en": "Now under the Code on Social Security, 2020 (in force from 21 November 2025) and the Social Security (Central) Rules, 2026. They replaced the Payment of Gratuity Act, 1972.\n• Applies to establishments with 10 or more employees\n• Payable after 5 years of continuous service. This is waived on death or disablement\n• Fixed-term employees qualify after 1 year, and working journalists after 3 years\n• Amount: last drawn wages × 15 × years of service ÷ 26. More than 6 extra months count as one more year\n• Maximum ₹20,00,000. There is no limit on the salary used\n• Pay within 30 days of it becoming payable. Late payment carries simple interest at 10% a year\n• Wages means broadly basic + DA + retaining allowance. If the excluded parts of pay are more than 50%, the extra is added back\n• Tax-free up to the least of: the gratuity received, ₹20 lakh, or 15/26 × last wages × years\n\nNew forms: nomination Form III, claim Form IV, employer notice Form V.",
+        "hi": "अब सामाजिक सुरक्षा संहिता, 2020 (21 नवंबर 2025 से लागू) और सामाजिक सुरक्षा (केंद्रीय) नियम, 2026 के तहत। इन्होंने ग्रेच्युटी भुगतान अधिनियम, 1972 की जगह ली है।\n• 10 या अधिक कर्मचारियों वाले प्रतिष्ठानों पर लागू\n• 5 वर्ष की निरंतर सेवा के बाद देय। मृत्यु या अशक्तता पर यह शर्त नहीं\n• निश्चित अवधि के कर्मचारी 1 वर्ष और श्रमजीवी पत्रकार 3 वर्ष बाद पात्र\n• राशि: अंतिम वेतन × 15 × सेवा के वर्ष ÷ 26। 6 से अधिक अतिरिक्त महीने एक और वर्ष गिने जाते हैं\n• अधिकतम ₹20,00,000। गणना वाले वेतन की कोई सीमा नहीं\n• देय होने के 30 दिन के भीतर भुगतान करें। देरी पर 10% वार्षिक साधारण ब्याज\n• वेतन यानी मोटे तौर पर मूल वेतन + DA + प्रतिधारण भत्ता। बाहर रखे गए हिस्से 50% से अधिक हों, तो अतिरिक्त राशि वापस जुड़ती है\n• इनमें से सबसे कम राशि तक कर-मुक्त: मिली ग्रेच्युटी, ₹20 लाख, या 15/26 × अंतिम वेतन × वर्ष\n\nनए फॉर्म: नामांकन फॉर्म III, दावा फॉर्म IV, नियोक्ता सूचना फॉर्म V।"
+      },
+      "verify": "Confirmed (verified by the owner against sources, 31 December 2026): 15/26, 5 years, maximum 20,00,000, payment within 30 days, more than 6 months counts as a full year. Code on Social Security 2020, sections 53 to 58.",
+      "verifyOther": "Confirmed (verified by the owner against sources, 31 December 2026): 10 or more employees; the exceptions to 5 years (death, disablement, fixed-term 1 year, journalists 3 years); the wage definition; the tax exemption.",
+      "lateInterestVerify": "Confirmed (verified by the owner, 1 January 2027): 10% a year, simple interest (the notified rate for long-term deposits).",
+      "formNumbersVerify": "Confirmed (verified by the owner against sources, 31 December 2026): nomination Form III, application Form IV, employer notice Form V."
+    },
+    {
+      "id": "forms", "title": { "en": "TDS: new sections and forms", "hi": "TDS: नई धाराएँ और फॉर्म" },
+      "body": {
+        "en": "The Income-tax Act 2025 applies from 1 April 2026.\n• Salary TDS: section 392 (old 192)\n• Other TDS: section 393 (old 193 to 196D)\n• TCS: section 394(1) (old 206C)\n• No PAN: section 397(2) (old 206AA)\n• Interest: section 398(3) (old 201(1A))\n• Late filing fee: section 427 (old 234E)\n\nForms: 24Q is now 138, 26Q is 140, 27Q is 144, 27EQ is 143, 26QB/QC/QD/QE are 141, Form 16 is 130, 16A is 131, 27D is 133.\n\nReturns for periods up to 31 March 2026 still use the old forms.",
+        "hi": "आयकर अधिनियम 2025, 1 अप्रैल 2026 से लागू है।\n• वेतन TDS: धारा 392 (पुरानी 192)\n• अन्य TDS: धारा 393 (पुरानी 193 से 196D)\n• TCS: धारा 394(1) (पुरानी 206C)\n• PAN न होने पर: धारा 397(2) (पुरानी 206AA)\n• ब्याज: धारा 398(3) (पुरानी 201(1A))\n• देर से फाइलिंग शुल्क: धारा 427 (पुरानी 234E)\n\nफॉर्म: 24Q अब 138, 26Q अब 140, 27Q अब 144, 27EQ अब 143, 26QB/QC/QD/QE अब 141, फॉर्म 16 अब 130, 16A अब 131, 27D अब 133 है।\n\n31 मार्च 2026 तक की अवधि के रिटर्न पुराने फॉर्म में ही भरें।"
+      }
+    },
+    {
+      "id": "rcm", "title": { "en": "Reverse charge (RCM)", "hi": "रिवर्स चार्ज (RCM)" },
+      "body": {
+        "en": "The buyer pays the GST instead of the supplier. Common cases:\n• Goods transport agency, where it has not opted for forward charge\n• Legal services from an advocate\n• Director's services (not as an employee)\n• Security services from a supplier that is not a body corporate\n• Commercial property rented from an unregistered owner\n• Import of services\n\nPay RCM tax in cash, not from ITC. You can then claim it as ITC if you are eligible. Issue a self-invoice when the supplier is unregistered, within 30 days of receiving the supply.",
+        "hi": "GST विक्रेता की जगह खरीदार जमा करता है। आम मामले:\n• माल परिवहन एजेंसी, जिसने फॉरवर्ड चार्ज नहीं चुना हो\n• वकील की कानूनी सेवाएँ\n• निदेशक की सेवाएँ (कर्मचारी के रूप में नहीं)\n• ऐसे आपूर्तिकर्ता से सुरक्षा सेवाएँ जो बॉडी कॉर्पोरेट न हो\n• अपंजीकृत मालिक से किराए पर ली गई व्यावसायिक संपत्ति\n• सेवाओं का आयात\n\nRCM का कर नकद में जमा करें, ITC से नहीं। पात्र होने पर बाद में इसका ITC लें। आपूर्तिकर्ता अपंजीकृत हो तो आपूर्ति मिलने के 30 दिन के भीतर सेल्फ-इनवॉइस बनाएँ।"
+      }
+    },
+    {
+      "id": "isd", "title": { "en": "Input Service Distributor (ISD)", "hi": "इनपुट सेवा वितरक (ISD)" },
+      "body": {
+        "en": "If one office receives invoices for services used by branches with other GSTINs on the same PAN, it must register as an ISD and pass on the credit. This is compulsory from 1 April 2025.\n• File GSTR-6 by the 13th of the next month\n• Distribute credit in the same month, in the ratio of turnover\n• Covers input services only, not goods or capital goods",
+        "hi": "यदि एक कार्यालय उन सेवाओं के इनवॉइस लेता है जिनका उपयोग उसी PAN के दूसरे GSTIN वाली शाखाएँ करती हैं, तो उसे ISD पंजीकरण लेकर क्रेडिट बाँटना होगा। यह 1 अप्रैल 2025 से अनिवार्य है।\n• GSTR-6 अगले महीने की 13 तारीख तक भरें\n• क्रेडिट उसी महीने में टर्नओवर के अनुपात में बाँटें\n• केवल इनपुट सेवाओं पर लागू, माल या पूँजीगत माल पर नहीं"
+      }
+    },
+    {
+      "id": "rule37", "title": { "en": "Rule 37: pay suppliers in 180 days", "hi": "नियम 37: 180 दिन में भुगतान" },
+      "body": {
+        "en": "Pay the supplier the full amount, with GST, within 180 days of the invoice date. If you do not:\n• Reverse the ITC, in proportion to the unpaid amount\n• Pay interest on it\n• Claim the ITC again once you pay the supplier. There is no time limit for this re-claim\n\nThis does not apply to RCM supplies.",
+        "hi": "इनवॉइस की तारीख से 180 दिन के भीतर विक्रेता को GST सहित पूरी राशि चुकाएँ। ऐसा न करने पर:\n• बकाया राशि के अनुपात में ITC वापस करें\n• उस पर ब्याज दें\n• विक्रेता को भुगतान के बाद ITC दोबारा लें। दोबारा लेने की कोई समय सीमा नहीं है\n\nयह RCM आपूर्ति पर लागू नहीं है।"
+      }
+    },
+    {
+      "id": "blocked", "title": { "en": "Blocked credits: section 17(5)", "hi": "अवरुद्ध क्रेडिट: धारा 17(5)" },
+      "body": {
+        "en": "ITC is generally not allowed on:\n• Cars and other passenger vehicles with up to 13 seats, and their insurance and repairs\n• Food, catering, beauty treatment, health services\n• Club and gym membership\n• Travel benefits for employees on leave\n• Works contract and construction of immovable property on own account\n• Goods lost, stolen, destroyed, written off, or given as gifts or free samples\n• Goods or services for personal use\n• CSR spending\n\nThere are exceptions, for example where the same item is supplied onward or the law requires an employer to provide it.",
+        "hi": "इन पर सामान्यतः ITC नहीं मिलता:\n• 13 सीट तक की कार और अन्य यात्री वाहन, तथा उनका बीमा और मरम्मत\n• भोजन, केटरिंग, ब्यूटी ट्रीटमेंट, स्वास्थ्य सेवाएँ\n• क्लब और जिम की सदस्यता\n• छुट्टी पर कर्मचारियों की यात्रा सुविधा\n• अपने लिए अचल संपत्ति का वर्क्स कॉन्ट्रैक्ट और निर्माण\n• खोया, चोरी हुआ, नष्ट, बट्टे खाते में डाला गया, या उपहार / मुफ्त सैंपल में दिया माल\n• निजी उपयोग का माल या सेवाएँ\n• CSR खर्च\n\nकुछ अपवाद हैं, जैसे जब वही वस्तु आगे बेची जाए या कानून के तहत नियोक्ता को उसे देना अनिवार्य हो।"
+      }
+    },
+    {
+      "id": "itc_limit", "title": { "en": "Last date to claim ITC", "hi": "ITC लेने की अंतिम तिथि" },
+      "body": {
+        "en": "Claim ITC for a financial year by 30 November of the next year, or by the date you file that year's annual return, whichever is earlier (section 16(4)).\n\nThe invoice must also appear in your GSTR-2B.",
+        "hi": "किसी वित्त वर्ष का ITC अगले वर्ष के 30 नवंबर तक, या उस वर्ष का वार्षिक रिटर्न भरने की तारीख तक लें, जो भी पहले हो (धारा 16(4))।\n\nइनवॉइस आपके GSTR-2B में भी दिखना चाहिए।"
+      }
+    },
+    {
+      "id": "setoff", "title": { "en": "Order of using ITC", "hi": "ITC उपयोग का क्रम" },
+      "body": {
+        "en": "1. Use all IGST credit first: against IGST, then CGST and SGST in any order\n2. CGST credit: against CGST, then IGST\n3. SGST credit: against SGST, then IGST\n\nCGST credit can never pay SGST, and SGST credit can never pay CGST.",
+        "hi": "1. पहले पूरा IGST क्रेडिट उपयोग करें: पहले IGST, फिर CGST और SGST किसी भी क्रम में\n2. CGST क्रेडिट: पहले CGST, फिर IGST\n3. SGST क्रेडिट: पहले SGST, फिर IGST\n\nCGST क्रेडिट से SGST और SGST क्रेडिट से CGST कभी नहीं चुकाया जा सकता।"
+      }
+    },
+    {
+      "id": "qrmp", "title": { "en": "QRMP scheme", "hi": "QRMP योजना" },
+      "body": {
+        "en": "For taxpayers with turnover up to ₹5 crore: file GSTR-1 and GSTR-3B quarterly, but pay tax monthly.\n• Months 1 and 2: pay by PMT-06 by the 25th of the next month\n• Pay either a fixed sum from the pre-filled challan, or your actual tax for the month\n• IFF is optional and lets B2B buyers see their invoices sooner",
+        "hi": "₹5 करोड़ तक टर्नओवर वालों के लिए: GSTR-1 और GSTR-3B तिमाही भरें, लेकिन कर हर महीने जमा करें।\n• पहला और दूसरा महीना: अगले महीने की 25 तारीख तक PMT-06 से भुगतान\n• पहले से भरे चालान की निश्चित राशि, या महीने का वास्तविक कर जमा करें\n• IFF वैकल्पिक है और इससे B2B खरीदारों को इनवॉइस जल्दी दिखते हैं"
+      }
+    },
+    {
+      "id": "tds_on_gst", "title": { "en": "Is TDS deducted on GST?", "hi": "क्या GST पर TDS कटता है?" },
+      "body": {
+        "en": "If the invoice shows GST separately, deduct TDS on the amount before GST. If GST is not shown separately, deduct on the full amount.",
+        "hi": "यदि इनवॉइस में GST अलग दिखाया गया है, तो GST से पहले की राशि पर TDS काटें। GST अलग न दिखाया हो तो पूरी राशि पर काटें।"
+      }
+    },
+    {
+      "id": "roc_late", "title": { "en": "ROC / MCA: late fees and extensions", "hi": "ROC / MCA: विलंब शुल्क और तिथि विस्तार" },
+      "body": {
+        "en": "Late fee: for most ROC forms, ₹100 for each day of delay, with no upper limit.\n\nExtensions: MCA sometimes extends a due date. This app always shows the usual date in the rules, not the extended one. Check the MCA portal for the latest position.\n\nAGM: the ADT-1, AOC-4 and MGT-7 dates assume an AGM on 30 September. If yours was earlier, they are due earlier.",
+        "hi": "विलंब शुल्क: अधिकतर ROC फॉर्म पर देरी के हर दिन के ₹100, कोई अधिकतम सीमा नहीं।\n\nतिथि विस्तार: MCA कभी-कभी अंतिम तिथि बढ़ाता है। यह ऐप हमेशा नियमों की सामान्य तिथि दिखाता है, बढ़ी हुई नहीं। ताज़ा स्थिति MCA पोर्टल पर जाँचें।\n\nAGM: ADT-1, AOC-4 और MGT-7 की तिथियाँ मानती हैं कि AGM 30 सितंबर को है। AGM पहले हुई हो तो ये भी पहले देय हैं।"
+      },
+      "verify": "Confirmed (verified by the owner against sources, 31 December 2026): 100 a day with no cap.",
+      "verifyOther": "Confirmed (verified by the owner, 1 January 2027): the wording. The FY 2025-26 extension example was removed at the owner's request. Also the wording of the calendar notes: DPT-3 covers loans that are not deposits, ADT-1 only when an auditor is appointed, MSME-1 for micro or small suppliers, and how ADT-1 and MGT-7A are counted for an OPC."
+    }
+  ],
+  "referenceVerify": "Confirmed (reviewed by the owner, 1 January 2027): all 13 short notes are accurate."
+}
